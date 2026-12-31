@@ -1,5 +1,5 @@
 # ANN Project: Student Pass / Fail Prediction
-# Based on loofy's ANN documents (9._ANN.docx + ANN_Code_Explanation.docx)
+# ANN model for student pass / fail prediction
 # Run in VS Code after: pip install -r requirements.txt
 
 import numpy as np
