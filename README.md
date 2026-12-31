@@ -1,36 +1,42 @@
-# ANN Project — Student Pass / Fail
+# ANN Student Pass / Fail Prediction
 
-Loofy, idhu unga ANN document base panni ready panna project.
+An Artificial Neural Network (ANN) project that predicts whether a student will pass or fail based on study hours and attendance.
 
-**Enna pannum?** Study Hours + Attendance kudutha, student PASS-a FAIL-a nu ANN predict pannum.
+## How it works
 
 - Input: 2 features (Study Hours, Attendance)
-- Hidden layer: Dense(8, relu) — patterns learn pannum
-- Output: Dense(1, sigmoid) — 0 to 1 probability
-- Probability >= 0.5 na PASS, illana FAIL
+- Hidden layer: Dense(8, activation="relu") learns patterns from the data
+- Output layer: Dense(1, activation="sigmoid") gives a probability between 0 and 1
+- Probability >= 0.5 means PASS, otherwise FAIL
 
-## VS Code-la run panna steps
+## Tech stack
 
-1. VS Code open pannu.
-2. File > Open Folder > indha `ann-project` folder-a select pannu.
-3. Terminal open pannu (Terminal > New Terminal).
-4. Requirements install pannu:
-   ```
-   pip install -r requirements.txt
-   ```
-5. Main project run pannu:
-   ```
-   python ann_student_pass_fail.py
-   ```
-6. TensorFlow illana / slow-na, NumPy demo run pannu (adhe idea, TensorFlow thevai illa):
-   ```
-   python ann_numpy_demo.py
-   ```
+- Python
+- TensorFlow / Keras
+- NumPy
+
+## How to run
+
+Install the requirements:
+
+```
+pip install -r requirements.txt
+```
+
+Run the main TensorFlow/Keras project:
+
+```
+python ann_student_pass_fail.py
+```
+
+Or run the NumPy-only demo (same idea, no TensorFlow needed):
+
+```
+python ann_numpy_demo.py
+```
 
 ## Files
 
-- `ann_student_pass_fail.py` — TensorFlow/Keras ANN (unga document code maadhiri)
-- `ann_numpy_demo.py` — NumPy mattum, seekiram run aagum
-- `requirements.txt` — thevaiyana libraries
-
-Interview one line: "ANN is a Deep Learning model consisting of interconnected neurons arranged in layers that learns patterns from data."
+- `ann_student_pass_fail.py` — TensorFlow/Keras ANN model
+- `ann_numpy_demo.py` — NumPy-only demo version
+- `requirements.txt` — required libraries
